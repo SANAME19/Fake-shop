@@ -1,0 +1,82 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CLASSES FLEX BOX */
+.flex{
+    display: flex;
+}
+
+
+/*CLASSE DE LARGEURS */
+
+/* GENERIQUE */
+.container-1000{
+    max-width: 1000px;
+    margin-left: auto;
+    margin: auto;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom:30px ;
+}
+
+/*HEADER/*
+
+
+/*HERO*/
+
+.hero{
+    margin-top: auto ;
+    padding:  10px 15px;
+    
+    
+    
+}
+.w-100{
+    width: 100%;
+}
+
+
+
+/*SECTION1 */
+
+
+
+.carte{
+    width: 40%;
+    background-color: grey;
+    padding:  5px 15px;
+    border-radius: 20px;
+    margin-top: 100px;
+
+
+}
+
+
+    .img
+    {
+        width: 20%;
+    }
+
+    #section1{
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: auto;
+          }
+
+ .spaceBetween {
+     justify-content: space-between;
+    
+ }
+
+    
+
+
+/*SECTION2 */
+
+/*FOOTER */
